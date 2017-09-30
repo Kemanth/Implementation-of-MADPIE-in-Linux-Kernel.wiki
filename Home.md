@@ -7,3 +7,5 @@
 * Added the course Instructor as collaborator in Git Hub
 
 ### ****Week 2 (September 24 - 30, 2017)****
+* Read the MADPIE Research Paper
+* Read the PIE kernel code
