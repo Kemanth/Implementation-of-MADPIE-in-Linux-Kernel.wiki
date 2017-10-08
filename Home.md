@@ -3,9 +3,14 @@
 ### ****Week 1 (September 10 - 16, 2017)****
 * Installed Git in Ubuntu and learn some basics about Git Hub
 * Created a clone of the latest Linux Kernel 4.13.1 from https://www.kernel.org/
-* Did a initial commit of the cloned repository and pushed the changes to Git Hub
+* Did an initial commit of the cloned repository and pushed the changes to Git Hub
 * Added the course Instructor as collaborator in Git Hub
 
 ### ****Week 2 (September 24 - 30, 2017)****
 * Read the MADPIE Research Paper
 * Read the PIE kernel code
+
+### ****Week 3 (October 1 - 7, 2017)****
+* Implemented the MADPIE code in Linux kernel
+* Sent the code for review to the instructor
+* Updated the code as suggested by the instructor
