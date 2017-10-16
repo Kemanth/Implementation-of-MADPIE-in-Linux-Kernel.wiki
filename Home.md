@@ -14,3 +14,7 @@
 * Implemented the MADPIE code in Linux kernel
 * Sent the code for review to the instructor
 * Updated the code as suggested by the instructor
+
+### ****Week 3 (October 8 - 14, 2017)****
+* Read how to compile, build and install Linux Kernel
+* Compiled the Linux Kernel successfully
