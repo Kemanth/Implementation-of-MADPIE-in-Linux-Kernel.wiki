@@ -19,5 +19,5 @@
 * Read how to compile, build and install Linux Kernel
 * Compiled the Linux Kernel successfully
 
-### ****Week 5 (October 15- 21, 2017)****
+### ****Week 5 (October 15 - 21, 2017)****
 * Read more about Linux Kernel Networking Subsystem
