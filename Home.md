@@ -15,6 +15,9 @@
 * Sent the code for review to the instructor
 * Updated the code as suggested by the instructor
 
-### ****Week 3 (October 8 - 14, 2017)****
+### ****Week 4 (October 8 - 14, 2017)****
 * Read how to compile, build and install Linux Kernel
 * Compiled the Linux Kernel successfully
+
+### ****Week 5 (October 15- 21, 2017)****
+* Read more about Linux Kernel Networking Subsystem
