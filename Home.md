@@ -21,3 +21,10 @@
 
 ### ****Week 5 (October 15 - 21, 2017)****
 * Read more about Linux Kernel Networking Subsystem
+
+### ****Week 6 (October 22 - 28, 2017)****
+* Successfully Setup the topology Client<--->Router<--->Server
+* Deployed the MADPIE AQM on the Router
+* Learnt basics of Flent (The FLExible Network Tester) from https://flent.org 
+* Installed the Flent tool on the Client
+* Started Testing MADPIE AQM using Flent
