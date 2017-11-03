@@ -30,4 +30,13 @@
 * Started Testing MADPIE AQM using Flent
 
 ### ****Week 7 (October 29 - November 4, 2017)****
-* Generate the Test Results and Sent the MADPIE Test results for review to instructor
+* Successfully completed testing of MADPIE AQM using Flent
+* Sent the generated MADPIE Test results to the instructor for review
+* Improved the indentation of the code as suggested by the instructor
+* Generated the patch for MADPIE AQM in Linux kernel
+
+## ****Summary**** 
+Successfully completed the implementation of MADPIE in Linux kernel
+
+### ****List of files modified:****
+* net/sched/sch_pie.c
