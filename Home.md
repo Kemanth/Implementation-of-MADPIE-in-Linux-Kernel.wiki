@@ -28,3 +28,6 @@
 * Learnt basics of Flent (The FLExible Network Tester) from https://flent.org 
 * Installed the Flent tool on the Client
 * Started Testing MADPIE AQM using Flent
+
+### ****Week 7 (October 29 - November 4, 2017)****
+* Generate the Test Results and Sent the MADPIE Test results for review to instructor
