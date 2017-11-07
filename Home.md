@@ -1,4 +1,4 @@
-# ****This is a wiki for assignment #FP4 in CS822****
+# ****This is a wiki for Assignment #FP4 in CS822****
 ## ****Weekly Progress****
 ### ****Week 1 (September 10 - 16, 2017)****
 * Installed Git in Ubuntu and learn some basics about Git Hub
